@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/includes/helpers.php'; redirect(current_user() ? 'dashboard.php' : 'login.php');

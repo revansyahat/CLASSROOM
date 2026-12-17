@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/includes/helpers.php'; if(current_user()) log_activity('logout'); $_SESSION=[]; session_destroy(); redirect('login.php');

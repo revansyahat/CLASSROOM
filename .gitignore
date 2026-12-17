@@ -1,0 +1,4 @@
+config/local.php
+.env
+/storage/private_uploads/*
+!/storage/private_uploads/.gitkeep
